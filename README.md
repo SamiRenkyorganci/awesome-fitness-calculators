@@ -87,6 +87,7 @@ Reference calculators for baseline weight comparison. BMI is a poor metric for m
 ## Protein & Nutrition
 
 - **[Examine.com Protein Calculator](https://examine.com/nutrition/protein-intake-calculator/)** — Protein needs by goal, citing research consensus ranges.
+- **[Health World Web Supplement Cost-per-Serving Calculator](https://www.healthworldweb.com/supplement-cost-per-serving-calculator/)** — Free, no-signup calculator that compares supplements (protein powders, creatine, vitamins) by cost per serving instead of bottle price; the arithmetic method is shown step by step.
 - **[Cronometer](https://cronometer.com/)** — Full-macronutrient food tracking with reference daily values.
 
 ## Reference Reading
