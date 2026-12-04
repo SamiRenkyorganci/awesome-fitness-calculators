@@ -1,4 +1,3 @@
-reddit
 # Awesome Fitness Calculators [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > A curated list of free, evidence-based online fitness calculators — for FFMI, TDEE, macros, one-rep max, body fat percentage, and lean body mass. Focused on tools that cite peer-reviewed research (Kouri, Mifflin-St Jeor, Epley, Brzycki) rather than proprietary formulas.
