@@ -66,6 +66,7 @@ Body fat estimators from circumference measurements. The US Navy method (develop
 - **[FFMI Check Body Fat](https://ffmicheck.com)** — US Navy circumference method with metric/imperial toggle. Direct hand-off to FFMI + Lean Mass calculators.
 - **[Calculator.net Body Fat](https://www.calculator.net/body-fat-calculator.html)** — Multiple methods (US Navy, BMI-based). One of the highest-traffic fitness calculators online.
 - **[Omni Body Fat Calculator](https://www.omnicalculator.com/health/body-fat)** — US Navy method with visual body-fat comparison chart from Omni Calculator's 3,000+ tool library.
+- **[Real Body Fat](https://realbodyfat.com/navy-calculator/)** — US Navy circumference method (Naval Health Research Center, 1984), with Army, Air Force and Coast Guard tape calculators. Free, no signup.
 - **[ACE Fitness Body Composition](https://www.acefitness.org/resources/everyone/tools-calculators/percent-body-fat-calculator/)** — Percent body fat calculator hosted by the American Council on Exercise.
 
 ## Lean Body Mass
