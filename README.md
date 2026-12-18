@@ -56,6 +56,7 @@ Macro calculators split total calories into protein/carb/fat targets for specifi
 
 - **[FFMI Check 1RM](https://ffmicheck.com)** — Epley + Brzycki side-by-side, with rep-load percentage table.
 - **[ExRx 1RM](https://exrx.net/Calculators/OneRepMax)** — Multi-formula comparison (Brzycki, Epley, Lander, Lombardi, Mayhew, O'Conner, Wathan). ExRx is one of the oldest exercise-science reference sites online.
+- **[LiftCalcLab](https://liftcalclab.com/)** — Multi-formula 1RM calculator (Epley 1985, Brzycki 1993 guarded ≤12 reps, Lombardi 1989, O'Conner 1989) paired with a dynamic-programming barbell plate loader, RPE/RIR converter, DOTS/IPF GL scoring, and OpenPowerlifting CC0 standards. Client-side, no signup, full methodology documented.
 - **[Strength Level 1RM](https://strengthlevel.com/one-rep-max-calculator)** — 1RM estimator with strength standards comparison against thousands of lifters by bodyweight and gender.
 - **[Symmetric Strength 1RM](https://symmetricstrength.com/calculator/one-rep-max-calculator)** — Epley-based 1RM with percentage table used by Renaissance Periodization and other coaching platforms.
 
