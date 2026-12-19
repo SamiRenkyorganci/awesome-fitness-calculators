@@ -40,6 +40,7 @@ TDEE calculators estimate maintenance calories from BMR + activity multiplier. M
 - **[Omni Calculator TDEE](https://www.omnicalculator.com/health/tdee)** — Multi-formula TDEE with clear activity level explanations.
 - **[Mayo Clinic Calorie Calculator](https://www.mayoclinic.org/healthy-lifestyle/weight-loss/in-depth/calorie-calculator/itt-20402304)** — Institutional calorie-need estimator from Mayo Clinic.
 - **[NIH Body Weight Planner](https://www.niddk.nih.gov/bwp)** — NIH-hosted energy-balance planner grounded in Hall et al. dynamic-body-weight research.
+- **[Velora Foods BMR Calculator](https://velorafoods.store/basal-metabolic-rate-calculator/)** — Basal metabolic rate from the Mifflin-St Jeor equation (Mifflin et al., 1990, American Journal of Clinical Nutrition), with the formula, worked examples, and limitations shown on the page. Free, no signup.
 
 ## Macronutrient Calculators
 
