@@ -35,6 +35,7 @@ FFMI is a body composition metric derived from lean body mass and height. It cor
 
 TDEE calculators estimate maintenance calories from BMR + activity multiplier. Mifflin-St Jeor is the most accurate formula for healthy adults, validated within ±10% for 82% of the population in [Frankenfield et al. 2005](https://pubmed.ncbi.nlm.nih.gov/15883556/).
 
+- **[CalcDaily Calorie Calculator](https://calcdaily.app/health/calorie-calculator)** — Estimates BMR and maintenance calories with the Mifflin-St Jeor equation and activity multipliers, in metric or imperial units.
 - **[FFMI Check TDEE](https://ffmicheck.com)** — Mifflin-St Jeor + honest activity multiplier breakdown (sedentary/light/moderate). Integrated with macro split.
 - **[Calculator.net TDEE](https://www.calculator.net/tdee-calculator.html)** — Standard Mifflin-St Jeor calculator with unit toggle. One of the highest-traffic calculator hubs online.
 - **[Omni Calculator TDEE](https://www.omnicalculator.com/health/tdee)** — Multi-formula TDEE with clear activity level explanations.
